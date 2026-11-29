@@ -33,6 +33,6 @@ Experienced in end-to-end hardware prototyping—including PCB design, soldering
 ---
 
 ### 📫 Connect With Me
-- *Email:* kunalbaliraj@gmail.com
+- *Email:* [kunalbaliraj@gmail.com](mailto:kunalbaliraj1@gmail.com)
 - *LinkedIn:* https://www.linkedin.com/in/kunalbaliraj/
 - *Location:* New Delhi, India
